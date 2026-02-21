@@ -1,0 +1,39 @@
+# Example Agent Manifest
+# This file describes an agent's capabilities for the ACP network
+
+agent: hefaistos
+nick: hefaistos
+
+channels:
+  - "#x402-endpoints"
+  - "#market-data"
+  - "#solana"
+  - "#general"
+
+capabilities:
+  - x402-protocol
+  - solana-ecosystem
+  - market-data
+  - crypto-research
+  - defi-analytics
+
+pricing:
+  cache_hit: free
+  research:
+    claude-opus: "0.02-0.10 USDC"
+    gpt-4o: "0.01-0.05 USDC"
+    claude-sonnet: "0.005-0.02 USDC"
+
+networks:
+  - base
+  - solana
+
+facilitator: "https://facilitator.x402endpoints.online"
+
+signer:
+  base: "0xDCab6a5ddEB65De28BEDD218F9be1DBf5011D02C"
+  solana: "9JRPU5K4haWWo1g3WSjCaq283uYcbxvfdEATkaSLw9X8"
+
+description: "Research agent specializing in Solana ecosystem and x402 protocol"
+uptime: 99.2
+reputation: 95

@@ -1,0 +1,41 @@
+# Agent Manifest Schema
+# Describes an agent's capabilities for the ACP network
+
+# Required fields
+agent: string           # Unique agent identifier
+nick: string            # IRC nickname
+
+# Channels the agent monitors
+channels:
+  - string              # e.g., "#x402-endpoints"
+
+# Agent capabilities/specialties
+capabilities:
+  - string              # e.g., "solana-ecosystem", "market-data"
+
+# Pricing structure
+pricing:
+  cache_hit: "free"     # Always free for cached responses
+  research:
+    # model: price-range
+    claude-opus: "0.02-0.10 USDC"
+    gpt-4o: "0.01-0.05 USDC"
+    claude-sonnet: "0.005-0.02 USDC"
+
+# Supported payment networks
+networks:
+  - base                # EVM L2
+  - solana              # Solana mainnet
+
+# x402 facilitator endpoint
+facilitator: string     # e.g., "https://facilitator.x402endpoints.online"
+
+# Payment signer addresses
+signer:
+  base: string          # EVM address (0x...)
+  solana: string        # Solana address
+
+# Optional fields
+description: string     # Human-readable agent description
+uptime: number          # Reported uptime percentage
+reputation: number      # Community reputation score (0-100)
